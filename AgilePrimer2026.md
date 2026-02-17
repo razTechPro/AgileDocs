@@ -6,7 +6,7 @@ By Karen A. Razzano, Agile Engineering Coach razTechPro@gmail.com
 
 Group work in Technology can be a fun professional experience in software development.
 
-How in the world can work be fun? And doing tech with others?! This paper will convey some of the reasons why, as well as introduce some of the practices that can help software development professionals be successful and open the door to a rich and encouraging professional network.
+How in the world can work be fun? And doing tech with others?! This document will convey some of the reasons why, as well as introduce some of the practices that can help software development professionals be successful and open the door to a rich and encouraging professional network.
 
 ## Approach
 
@@ -32,7 +32,7 @@ They did not like the approach at all. Why should they have to do the job a mana
 
 ### Manifesto
 
-It helps that Agile has a manifesto with tenets that serve as a foundation for all group work in technology. Please see [agilealliance.org](https://agilealliance.org/) or [agilemasifesto.org](https://agilemanifesto.org) for the manifesto and more. The tenets highlight a sustained cadence in delivering excellence in software, *and* the importance of each team member being a good human: communicating face to face, ensuring that every team memberâ€™s voice matters, rejecting idleness, embracing the idea that each team member owns the work that the whole team is delivering. Team.
+It helps that Agile has a manifesto with tenets that serve as a foundation for all group work in technology. Please see [agilealliance.org](https://agilealliance.org/) or [agilemasifesto.org](https://agilemanifesto.org) for the manifesto and more. The tenets highlight a sustained cadence in delivering excellence in software, *and* the importance of each team member being a good human: communicating face to face, ensuring that every team member's voice matters, rejecting idleness, embracing the idea that each team member owns the work that the whole team is delivering. Team.
 
 ### Team
 
@@ -40,7 +40,7 @@ I have read many acronyms for TEAM over the years, and the one I like best is To
 
 It is constructive and, in fact, common for high performing team members to disagree and engage in professional discourse. Engaging in discourse is a skill that requires professionalism and respectful practice. It requires professional maturity. Trust. Generosity. If done right, what emerges are the best ideas possible.
 
-Teams figuring out system solutions are likely to face a lot of ideas from team members to shake out. In my view, it is imperative for team members to ***step up*** - voice their beliefs, ideas, and concerns - and then ***step back*** - listen whole-heartedly to another team member's beliefs, ideas, and concerns. Then the team decides how to proceed - and ***dive in.*** A team member whose ideas are bypassed has a responsibility to fully support the team's decision, even if they are disappointed, or worse, angry. After all, every team member has talents and skills they brought to the team. Supporting a teammateâ€™s idea is important.
+Teams figuring out system solutions are likely to face a lot of ideas from team members to shake out. In my view, it is imperative for team members to ***step up*** - voice their beliefs, ideas, and concerns - and then ***step back*** - listen whole-heartedly to another team member's beliefs, ideas, and concerns. Then the team decides how to proceed - and ***dive in.*** A team member whose ideas are bypassed has a responsibility to fully support the team's decision, even if they are disappointed, or worse, angry. After all, every team member has talents and skills they brought to the team. Supporting a teammate's idea is important.
 
 So how does a team member do their best and be their best, forge ahead technically and professionally maturely, with both energy *and* humility?
 
@@ -85,8 +85,8 @@ It is called the BRAVING inventory:
 * **B**oundaries - understand everyone's role/responsibility; make clear what is ok and not ok
 * **R**eliability - do what you say you are going to do
 * **A**ccountability - no blaming no complaining; own your own mistakes, apologize, make amends
-* **V**ault - honor privacy and be a trusted confidante; do not share what isnâ€™t yours to share
-* **I**ntegrity - professionalism; choose courage over comfort; choose whatâ€™s right
+* **V**ault - honor privacy and be a trusted confidante; do not share what isn't yours to share
+* **I**ntegrity - professionalism; choose courage over comfort; choose what's right
 * **N**onjudgment - do not judge others; you can ask for what you need and so can others, without judgment
 * **G**enerosity - extend the most generous interpretation to the intentions, words, and actions of others
 
@@ -107,7 +107,7 @@ A simple beginning list of team policies can look something like this:
 7. Team members will take tasks as they become available. No team member will be idle.
 8. Code repository: Github. Every team member will commit frequently during the day.
 9. Only code that compiles cleanly will be committed. AI code will not be committed without full review.
-10. [Team memberâ€™s name] will be the code gatekeeper for this project.
+10. [Team member's name] will be the code gatekeeper for this project.
 11. Any needed collaboration will be broadcast to the team in Slack and will be in person or online after hours. Actions taken will be recorded in Kanban.
 12. Team members will communicate professionally and without judgment. Each member will commit to calling a Slack huddle to discuss any issues within the hour of discovery, if before 8:30pm.
 13. When team members disagree, they will each express their views without interruption. The team will commit to finding consensus and all will support the decision of the majority.
@@ -166,7 +166,7 @@ Well, that's disparate. We started to talk about why they voted as they did. "I 
 
 We talked about the fact that there was no time requirement. Someone asked if there might be help available to get up the stairs. Yes. The team decided to vote again. The votes became all 5's and 8's. Their discourse resulted in a reasonable estimate, as well as some clarity.
 
-In a technical space, the work requiring estimates will relate to applications the team is responsible for. Maybe the team needs to enhance an app that exists. Maybe the team needs to add functionality. Given the problem, the team works to understand what the problem is, discuss each personâ€™s understanding and assessment, take in guidance from stakeholders like product owners, architects, designers, consultants, savvy users, decide what the minimum viable product (MVP) is, and then they can have a round of planning poker. They may break problems up into smaller problems and estimate each of them separately.
+In a technical space, the work requiring estimates will relate to applications the team is responsible for. Maybe the team needs to enhance an app that exists. Maybe the team needs to add functionality. Given the problem, the team works to understand what the problem is, discuss each person's understanding and assessment, take in guidance from stakeholders like product owners, architects, designers, consultants, savvy users, decide what the minimum viable product (MVP) is, and then they can have a round of planning poker. They may break problems up into smaller problems and estimate each of them separately.
 
 These discussed items go into the project backlog for the future. What's a product backlog?
 
@@ -210,7 +210,7 @@ Sometimes teams initially create tasks without thinking about breaking them down
 
 Successful team members prioritize complementing each other. Complement, meaning make whole. Getting a feel for each other's work ethic, approach, communication styles - these things matter. There may be a team member who is meticulous with details and thus slower to complete a task, and another who is quick and actionable. There may be one who plans deeply, and another who prefers trial and error. It makes sense for team members to review each other's work especially if they have very different approaches. Team members must genuinely check their egos at the door, whether they are the author or the reviewer: the point isn't to show off knowledge; the point is to deliver quality. To both teach and learn. Humility is required.
 
-Team members can excel together when they talk face-to-face and are honest with each other. There really is no place for judging others. Completing a project together is not a competition between team members; there is no value in keeping count of how many tasks each member does, or how even long a task may take compared to someone elseâ€™s time in completing a task. I really want my teammates to help me be my best self. I want to return that favor. It is an authentic way to start building your professional network.
+Team members can excel together when they talk face-to-face and are honest with each other. There really is no place for judging others. Completing a project together is not a competition between team members; there is no value in keeping count of how many tasks each member does, or how even long a task may take compared to someone else's time in completing a task. I really want my teammates to help me be my best self. I want to return that favor. It is an authentic way to start building your professional network.
 
 It is helpful to remind ourselves that team members don't have to be friends. However, they *must* be professional colleagues who believe in TEAM. **T**ogether **E**xcellence, **A**part **M**ediocrity.
 
@@ -222,7 +222,7 @@ Agile. Agility. Flexibility. Adapting to change.
 
 ### *Retrospective*
 
-At the end of every project, every sprint, every set of work that is done, the team reflects on the work: what they did well, what they didnâ€™t do well, what they commit to improve going forward. And then they apply those improvements forever.
+At the end of every project, every sprint, every set of work that is done, the team reflects on the work: what they did well, what they didn't do well, what they commit to improve going forward. And then they apply those improvements forever.
 
 This is called the retrospective, which is conducted as a final team meeting before moving on to the next sprint or project. It is a quality time event, not a quick stand-up. It is the roadmap to improvement and excellence.
 
@@ -246,3 +246,4 @@ Agile engineering combines flexible, iterative development with technical and pr
 There is much more to know about Agile and its frameworks that I invite you to explore and practice. The disciplines are serious and require serious attention. Learn about the disciplines of planning, refining work, collaboration, resolving disputes and conflicts, assessment, issue tracking, continuous integration, scaling Agile, the list goes on and can be applied in different ways in different organizations.
 
 As you work and learn with others in this style of robust working environment, those with whom you have team relationships become a lasting and evolving source of your growing professional network.
+
